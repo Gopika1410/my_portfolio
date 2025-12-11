@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gopika M | Electronics & Instrumentation Engineer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Home Page Specific Styles */
+        #home {
+            background: linear-gradient(135deg, var(--white) 0%, var(--light-blue) 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 150px 0 100px;
+        }
+
+        #home::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: rgba(26, 75, 140, 0.05);
+            top: -250px;
+            right: -150px;
+        }
+
+        #home::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: rgba(42, 107, 200, 0.05);
+            bottom: -150px;
+            left: -100px;
+        }
+
+        .home-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .home-text h1 {
+            font-size: 3.2rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .home-text .title {
+            font-size: 1.5rem;
+            color: var(--accent-blue);
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .home-text p {
+            font-size: 1.1rem;
+            color: var(--gray-medium);
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .contact-info a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .contact-info a:hover {
+            color: var(--accent-blue);
+        }
+
+        .home-image {
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            background-color: var(--light-blue);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profile-img i {
+            font-size: 10rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        .profile-img h3 {
+            font-size: 1.5rem;
+        }
+
+        @media (max-width: 992px) {
+            .home-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .home-text h1 {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .home-text h1 {
+                font-size: 2.4rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            #home {
+                padding: 150px 0 80px;
+            }
+            
+            .home-text h1 {
+                font-size: 2rem;
+            }
+            
+            .home-text .title {
+                font-size: 1.2rem;
+            }
+        }
+        
+        /* Brief Sections Styles */
+        .brief-sections {
+            padding: 60px 0;
+            background: #f8fafc;
+        }
+        
+        .brief-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .brief-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .brief-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .brief-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .brief-card h3 {
+            color: #1a4b8c;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .brief-card h3 i {
+            color: #2a6bc8;
+        }
+        
+        .brief-card p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .brief-card a {
+            color: #2a6bc8;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: color 0.3s ease;
+        }
+        
+        .brief-card a:hover {
+            color: #1a4b8c;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: #1a4b8c;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">Gopika<span>M</span></a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills-education.html">Skills & Education</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="certifications-training.html">Certifications</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <section id="home">
+        <div class="container">
+            <div class="home-content">
+                <div class="home-text">
+                    <h1>Gopika M</h1>
+                    <div class="title">Electronics & Instrumentation Engineering Student</div>
+                    <p>A dedicated engineering student passionate about industrial instrumentation, process control, and emerging technologies. Seeking to apply technical knowledge in challenging industrial environments while continuously learning and growing professionally.</p>
+                    
+                    <div class="contact-info">
+                        <a href="tel:+917010590477"><i class="fas fa-phone"></i> +91 7010590477</a>
+                        <a href="mailto:gopikamahendran14@gmail.com"><i class="fas fa-envelope"></i> gopikamahendran14@gmail.com</a>
+                        <a href="https://github.com/Gopikal40" target="_blank"><i class="fab fa-github"></i> github.com/Gopikal40</a>
+                    </div>
+                    
+                    <a href="contact.html" class="btn">Get In Touch</a>
+                </div>
+                <div class="home-image">
+                    <div class="profile-img">
+                        <img src="image5.0.jpg" alt="Gopika M" class="my-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Gopika<span>M</span></div>
+                    <p>Electronics & Instrumentation Engineering student with expertise in industrial systems, programming, and emerging technologies. Committed to innovation and continuous learning.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/Gopikal40" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="mailto:gopikamahendran14@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="skills-education.html">Skills & Education</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="certifications-training.html">Certifications</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-graduation-cap"></i> BE Electronics & Instrumentation</p>
+                    <p><i class="fas fa-university"></i> Kongu Engineering College</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Perundurai, Tamil Nadu</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Gopika M. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Brief Sections -->
+    <section class="brief-sections">
+        <div class="brief-container">
+            <h2 class="section-title">Overview</h2>
+            <p class="section-subtitle">A quick glimpse into my technical expertise, academic background, and accomplishments</p>
+            
+            <div class="brief-grid">
+                <div class="brief-card">
+                    <h3><i class="fas fa-graduation-cap"></i> Skills & Education</h3>
+                    <p>Currently pursuing BE in Electronics & Instrumentation at Kongu Engineering College with a CGPA of 8.79. Technical skills include PLC & SCADA, Python programming, industrial automation, IoT, and process control instrumentation.</p>
+                    <a href="skills-education.html">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="brief-card">
+                    <h3><i class="fas fa-project-diagram"></i> Projects</h3>
+                    <p>Developed several technical projects including "Machine Learning-based Medical Diagnosis System" and "PLC-based Automatic Bottle Filling System". Experienced in industrial automation, IoT applications, and programming solutions.</p>
+                    <a href="projects.html">View Projects <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="brief-card">
+                    <h3><i class="fas fa-certificate"></i> Certifications</h3>
+                    <p>Certified in PLC & SCADA, Python Programming, IoT Fundamentals, Industrial Automation, and Process Instrumentation. Completed internships and training programs with leading industrial automation companies.</p>
+                    <a href="certifications-training.html">View Certifications <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="brief-card">
+                    <h3><i class="fas fa-trophy"></i> Achievements</h3>
+                    <p>Awarded Gold Medal in State-level Technical Symposium, presented research paper on industrial automation, active member of ISA Student Chapter, and recognized for academic excellence throughout engineering studies.</p>
+                    <a href="achievements.html">View Achievements <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

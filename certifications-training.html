@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications | Gopika M</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Certifications & Training Page Specific Styles */
+        #certifications-training {
+            background-color: var(--white);
+            padding: 120px 0 80px;
+        }
+
+        .linear-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--dark-blue);
+            margin-bottom: 15px;
+        }
+
+        .section-header p {
+            color: var(--gray-medium);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Certifications Section */
+        .certifications-section {
+            margin-bottom: 60px;
+        }
+
+        .section-subtitle {
+            font-size: 1.8rem;
+            color: var(--dark-blue);
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-subtitle::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-blue);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .certifications-container {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .certification-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-left: 4px solid var(--accent-blue);
+        }
+
+        .certification-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .certification-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            color: var(--primary-blue);
+            display: flex;
+            align-items: center;
+        }
+
+        .certification-card h3 i {
+            margin-right: 12px;
+            color: var(--accent-blue);
+        }
+
+        .certification-card p {
+            color: var(--gray-medium);
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .certification-card .issuer {
+            color: var(--accent-blue);
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding-top: 15px;
+            border-top: 1px solid var(--light-blue);
+        }
+
+        /* Training Section */
+        .training-section {
+            margin-top: 60px;
+            padding-top: 60px;
+            border-top: 1px solid var(--light-blue);
+        }
+
+        .training-container {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .training-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-left: 4px solid var(--primary-blue);
+        }
+
+        .training-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .training-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: var(--dark-blue);
+            display: flex;
+            align-items: center;
+        }
+
+        .training-card h3 i {
+            margin-right: 12px;
+            color: var(--primary-blue);
+        }
+
+        .training-card .company {
+            color: var(--accent-blue);
+            font-weight: 500;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .training-card .date {
+            color: var(--gray-medium);
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .training-card .date i {
+            margin-right: 8px;
+            color: var(--accent-blue);
+        }
+
+        .training-card p {
+            color: var(--gray-dark);
+            line-height: 1.6;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .section-subtitle {
+                font-size: 1.5rem;
+            }
+
+            .certification-card, .training-card {
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            #certifications-training {
+                padding: 100px 0 60px;
+            }
+
+            .certification-card, .training-card {
+                padding: 20px;
+            }
+
+            .training-section {
+                padding-top: 40px;
+                margin-top: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">Gopika<span>M</span></a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills-education.html">Skills & Education</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="certifications-training.html" class="active">Certifications</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Certifications & Training Page -->
+    <section id="certifications-training">
+        <div class="container linear-container">
+            <div class="section-header">
+                <h2>Certifications & Training</h2>
+                <p>Professional certifications and industrial training</p>
+            </div>
+            
+            <!-- Certifications Section -->
+            <div class="certifications-section">
+                <h3 class="section-subtitle">Professional Certifications</h3>
+                <div class="certifications-container">
+                    <div class="certification-card">
+                        <h3><i class="fas fa-certificate"></i> Basics of Java</h3>
+                        <p>Fundamental concepts of Java programming including Object-Oriented Programming (OOP), data structures, and basic algorithms. Completed comprehensive coursework covering Java syntax, classes, objects, and exception handling.</p>
+                        <div class="issuer">Issued by: Infosys Springboard</div>
+                    </div>
+                    
+                    <div class="certification-card">
+                        <h3><i class="fas fa-certificate"></i> Python Essentials</h3>
+                        <p>Core Python programming skills including data types, control structures, functions, and modules. Gained expertise in Python programming for data analysis, automation, and application development.</p>
+                        <div class="issuer">Issued by: Infosys Springboard</div>
+                    </div>
+                    
+                    <div class="certification-card">
+                        <h3><i class="fas fa-certificate"></i> Machine Learning & Deep Learning</h3>
+                        <p>Comprehensive understanding of Machine Learning algorithms, neural networks, and deep learning architectures. Covered supervised and unsupervised learning, neural network design, and practical implementation of ML models.</p>
+                        <div class="issuer">Issued by: NPTEL (National Programme on Technology Enhanced Learning)</div>
+                    </div>
+                    
+                    <div class="certification-card">
+                        <h3><i class="fas fa-certificate"></i> Matlab and Simulink</h3>
+                        <p>Proficiency in MATLAB programming and Simulink modeling for engineering applications. Learned to develop simulations, analyze data, and create models for control systems and signal processing.</p>
+                        <div class="issuer">Issued by: Kongu Engineering College</div>
+                    </div>
+                    
+                    <div class="certification-card">
+                        <h3><i class="fas fa-certificate"></i> Hindi Language Courses</h3>
+                        <p>Certificate, Diploma, and Advance Diploma courses in Hindi language proficiency from the Central Hindi Directorate, Government of India. Demonstrated advanced proficiency in Hindi language reading, writing, and communication.</p>
+                        <div class="issuer">Issued by: Central Hindi Directorate, Government of India</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Training Section -->
+            <div class="training-section">
+                <h3 class="section-subtitle">Industrial Training</h3>
+                <div class="training-container">
+                    <div class="training-card">
+                        <h3><i class="fas fa-industry"></i> VV Titanium Pigments Private Limited</h3>
+                        <div class="company">Tuticorin, Tamil Nadu</div>
+                        <div class="date"><i class="far fa-calendar-alt"></i> Completed: 20.07.2024 to 25.07.2024</div>
+                        <p>Hands-on training in industrial instrumentation systems, process control, and quality assurance procedures in a chemical manufacturing environment. Gained practical experience with measurement instruments, control systems, and industrial automation in chemical processing.</p>
+                    </div>
+                    
+                    <div class="training-card">
+                        <h3><i class="fas fa-industry"></i> Kannan Felt Finishing Centre</h3>
+                        <div class="company">Erode, Tamil Nadu</div>
+                        <div class="date"><i class="far fa-calendar-alt"></i> Completed: 21.12.2024 to 26.12.2025</div>
+                        <p>Practical experience in industrial automation, control systems, and maintenance procedures in textile manufacturing processes. Worked with automated machinery, learned about process optimization, and understood maintenance protocols in textile production facilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Gopika<span>M</span></div>
+                    <p>Electronics & Instrumentation Engineering student with expertise in industrial systems, programming, and emerging technologies. Committed to innovation and continuous learning.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/Gopikal40" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="mailto:gopikannahendran14@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="skills-education.html">Skills & Education</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="certifications-training.html">Certifications</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-graduation-cap"></i> BE Electronics & Instrumentation</p>
+                    <p><i class="fas fa-university"></i> Kongu Engineering College</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Perundurai, Tamil Nadu</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Gopika M. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

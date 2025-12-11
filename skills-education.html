@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills & Education | Gopika M</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Skills & Education Page Specific Styles */
+        #skills-education {
+            background-color: var(--white);
+            padding: 120px 0 80px;
+        }
+
+        .linear-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Education Timeline Section */
+        .education-section {
+            margin-bottom: 60px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--dark-blue);
+            margin-bottom: 15px;
+        }
+
+        .section-header p {
+            color: var(--gray-medium);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .education-timeline {
+            position: relative;
+            padding-left: 30px;
+            margin-top: 30px;
+        }
+
+        .education-timeline::before {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--accent-blue);
+            top: 0;
+            bottom: 0;
+            left: 0;
+        }
+
+        .timeline-item {
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            background-color: var(--white);
+            border: 4px solid var(--accent-blue);
+            border-radius: 50%;
+            left: -38px;
+            top: 5px;
+        }
+
+        .timeline-content {
+            background-color: var(--white);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--accent-blue);
+        }
+
+        .timeline-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+            color: var(--primary-blue);
+        }
+
+        .timeline-content .date {
+            color: var(--accent-blue);
+            font-weight: 500;
+            margin-bottom: 10px;
+            display: block;
+            font-size: 1rem;
+        }
+
+        .timeline-content p {
+            color: var(--gray-medium);
+            margin-bottom: 5px;
+        }
+
+        .timeline-content strong {
+            color: var(--dark-blue);
+        }
+
+        /* Skills Section - Below Education */
+        .skills-section {
+            margin-top: 60px;
+            padding-top: 60px;
+            border-top: 1px solid var(--light-blue);
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .skill-category {
+            background-color: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-top: 4px solid var(--accent-blue);
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .skill-category h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--dark-blue);
+            display: flex;
+            align-items: center;
+        }
+
+        .skill-category h3 i {
+            margin-right: 12px;
+            color: var(--accent-blue);
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px solid var(--light-blue);
+        }
+
+        .skill-list li:last-child {
+            border-bottom: none;
+        }
+
+        .skill-list li i {
+            color: var(--accent-blue);
+            margin-right: 12px;
+            font-size: 0.9rem;
+            width: 20px;
+        }
+
+        .skill-list li span {
+            font-weight: 500;
+            color: var(--gray-dark);
+        }
+
+        /* Skills Progress (Optional - Visual Representation) */
+        .skill-progress {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 5px;
+        }
+
+        .progress-bar {
+            width: 60%;
+            height: 8px;
+            background-color: var(--light-blue);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background-color: var(--accent-blue);
+            border-radius: 4px;
+        }
+
+        .skill-level {
+            color: var(--accent-blue);
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .education-timeline {
+                padding-left: 20px;
+            }
+
+            .timeline-item::before {
+                left: -33px;
+            }
+
+            .timeline-content {
+                padding: 20px;
+            }
+
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            #skills-education {
+                padding: 100px 0 60px;
+            }
+
+            .education-timeline::before {
+                left: 10px;
+            }
+
+            .timeline-item::before {
+                left: -28px;
+            }
+
+            .skill-category {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">Gopika<span>M</span></a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills-education.html" class="active">Skills & Education</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="certifications-training.html">Certifications</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Skills & Education Page -->
+    <section id="skills-education">
+        <div class="container linear-container">
+            <!-- Education Section -->
+            <div class="education-section">
+                <div class="section-header">
+                    <h2>Education Timeline</h2>
+                    <p>My academic journey and qualifications</p>
+                </div>
+                
+                <div class="education-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>BE Electronics and Instrumentation Engineering</h3>
+                            <span class="date">2023 – 2027</span>
+                            <p>Kongu Engineering College, Perundurai</p>
+                            <p><strong>CGPA:</strong> 8.15 (Current)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Higher Secondary Education (HSC)</h3>
+                            <span class="date">2022 – 2023</span>
+                            <p>Holy Cross Anglo Indian Higher Secondary School, Thoothukudi</p>
+                            <p><strong>Percentage:</strong> 88.8%</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Secondary Education (SSLC)</h3>
+                            <span class="date">2020 – 2021</span>
+                            <p>Holy Cross Anglo Indian Higher Secondary School, Thoothukudi</p>
+                            <p><strong>Percentage:</strong> 80%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Section - Below Education -->
+            <div class="skills-section">
+                <div class="section-header">
+                    <h2>Skills & Languages</h2>
+                    <p>Technical proficiencies and capabilities</p>
+                </div>
+                
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                        <ul class="skill-list">
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>C Programming</span>
+                                <div class="skill-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%"></div>
+                                    </div>
+                                    <div class="skill-level">Advanced</div>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>Python</span>
+                                <div class="skill-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 80%"></div>
+                                    </div>
+                                    <div class="skill-level">Advanced</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                        <ul class="skill-list">
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>Communication</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>Teamwork</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>Leadership</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>Problem Solving</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>Innovation</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3><i class="fas fa-industry"></i> Areas of Expertise</h3>
+                        <ul class="skill-list">
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>Industrial Instrumentation</span>
+                                <div class="skill-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 90%"></div>
+                                    </div>
+                                    <div class="skill-level">Expert</div>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>Process Control</span>
+                                <div class="skill-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%"></div>
+                                    </div>
+                                    <div class="skill-level">Advanced</div>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>IoT Systems</span>
+                                <div class="skill-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%"></div>
+                                    </div>
+                                    <div class="skill-level">Intermediate</div>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-caret-right"></i>
+                                <span>Embedded Systems</span>
+                                <div class="skill-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 70%"></div>
+                                    </div>
+                                    <div class="skill-level">Intermediate</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Gopika<span>M</span></div>
+                    <p>Electronics & Instrumentation Engineering student with expertise in industrial systems, programming, and emerging technologies. Committed to innovation and continuous learning.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/Gopikal40" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="mailto:gopikannahendran14@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="skills-education.html">Skills & Education</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="certifications-training.html">Certifications</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-graduation-cap"></i> BE Electronics & Instrumentation</p>
+                    <p><i class="fas fa-university"></i> Kongu Engineering College</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Perundurai, Tamil Nadu</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Gopika M. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Gopika M</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Projects Page Specific Styles */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-top: 4px solid var(--accent-blue);
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-header {
+            background-color: var(--light-blue);
+            padding: 25px;
+            text-align: center;
+        }
+
+        .project-header i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-blue);
+        }
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+
+        .project-content p {
+            color: var(--gray-medium);
+            margin-bottom: 20px;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background-color: var(--light-blue);
+            color: var(--primary-blue);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">Gopika_<span>M</span></a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills-education.html">Skills & Education</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="certifications-training.html">Certifications</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Projects Page -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Projects & Presentations</h2>
+                <p>Technical implementations and research presentations</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-hospital-alt"></i>
+                        <h3>Alert System in Nursing Station</h3>
+                    </div>
+                    <div class="project-content">
+                        <p>Developed an alert system for nursing stations to improve patient care and emergency response times. The system integrates sensors and notification mechanisms for critical patient monitoring.</p>
+                        <div class="project-tags">
+                            <span class="tag">Embedded Systems</span>
+                            <span class="tag">IoT</span>
+                            <span class="tag">Healthcare Tech</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-cloud-sun"></i>
+                        <h3>IoT Based Weather Monitoring System</h3>
+                    </div>
+                    <div class="project-content">
+                        <p>Designed and implemented an IoT-based weather monitoring system that collects real-time environmental data including temperature, humidity, and atmospheric pressure for analysis and forecasting.</p>
+                        <div class="project-tags">
+                            <span class="tag">IoT</span>
+                            <span class="tag">Data Analysis</span>
+                            <span class="tag">Sensors</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Cyber Security Paper</h3>
+                    </div>
+                    <div class="project-content">
+                        <p>Presented a paper on Cyber Security at Intellina'24 hosted by Coimbatore Institute of Technology. Explored emerging threats, security protocols, and protective measures in digital systems.</p>
+                        <div class="project-tags">
+                            <span class="tag">Cyber Security</span>
+                            <span class="tag">Research</span>
+                            <span class="tag">Presentation</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-charging-station"></i>
+                        <h3>Portable Charging Station Paper</h3>
+                    </div>
+                    <div class="project-content">
+                        <p>Presented a paper on Portable Mobile and Laptop Charging Station at Invente'24 at SSN College Chennai. Focused on innovative power solutions and energy-efficient charging technologies.</p>
+                        <div class="project-tags">
+                            <span class="tag">Power Systems</span>
+                            <span class="tag">Renewable Energy</span>
+                            <span class="tag">Innovation</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Label Cutting Machine Paper</h3>
+                    </div>
+                    <div class="project-content">
+                        <p>Presented a paper on Label Cutting and Counting Machine at Elect-Era'25 at Coimbatore Institute of Technology. Discussed automation solutions for industrial labeling and packaging processes.</p>
+                        <div class="project-tags">
+                            <span class="tag">Automation</span>
+                            <span class="tag">Industrial Systems</span>
+                            <span class="tag">Manufacturing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Gopika<span>M</span></div>
+                    <p>Electronics & Instrumentation Engineering student with expertise in industrial systems, programming, and emerging technologies. Committed to innovation and continuous learning.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/Gopikal40" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="mailto:gopikannahendran14@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="skills-education.html">Skills & Education</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="certifications-training.html">Certifications</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-graduation-cap"></i> BE Electronics & Instrumentation</p>
+                    <p><i class="fas fa-university"></i> Kongu Engineering College</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Perundurai, Tamil Nadu</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Gopika M. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Gopika M</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Clean About Page Styles */
+        #about {
+            padding: 120px 0 80px;
+            background-color: var(--white);
+        }
+
+        .about-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-content {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            margin-bottom: 50px;
+        }
+
+        .about-intro {
+            margin-bottom: 40px;
+        }
+
+        .about-intro h2 {
+            font-size: 2rem;
+            color: var(--dark-blue);
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .about-intro p {
+            color: var(--gray-medium);
+            line-height: 1.8;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        /* Areas of Interest Section */
+        .interests-section {
+            padding-top: 40px;
+            border-top: 1px solid var(--light-blue);
+        }
+
+        .interests-section h2 {
+            font-size: 1.8rem;
+            color: var(--dark-blue);
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .interests-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .interest-card {
+            background-color: var(--light-blue);
+            padding: 25px;
+            border-radius: 10px;
+            transition: var(--transition);
+            border-left: 4px solid var(--accent-blue);
+        }
+
+        .interest-card:hover {
+            transform: translateY(-5px);
+            background-color: var(--white);
+            box-shadow: var(--shadow);
+        }
+
+        .interest-card i {
+            font-size: 2.2rem;
+            color: var(--accent-blue);
+            margin-bottom: 15px;
+        }
+
+        .interest-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--dark-blue);
+        }
+
+        .interest-card p {
+            color: var(--gray-medium);
+            line-height: 1.6;
+        }
+
+        /* Contact Info Section */
+        .contact-info-section {
+            background-color: var(--light-blue);
+            padding: 40px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        .contact-info-section h2 {
+            font-size: 1.8rem;
+            color: var(--dark-blue);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+
+        .contact-card {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--white);
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-card i {
+            font-size: 2rem;
+            color: var(--accent-blue);
+            margin-bottom: 15px;
+        }
+
+        .contact-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: var(--dark-blue);
+        }
+
+        .contact-card a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            transition: var(--transition);
+            display: block;
+        }
+
+        .contact-card a:hover {
+            color: var(--accent-blue);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .about-content {
+                padding: 30px;
+            }
+
+            .interests-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-intro h2 {
+                font-size: 1.7rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            #about {
+                padding: 100px 0 60px;
+            }
+
+            .about-content {
+                padding: 20px;
+            }
+
+            .contact-info-section {
+                padding: 25px;
+            }
+
+            .about-intro p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">Gopika<span>M</span></a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="skills-education.html">Skills & Education</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="certifications-training.html">Certifications</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Clean About Page -->
+    <section id="about">
+        <div class="container about-container">
+            <!-- About Content -->
+            <div class="about-content">
+                <!-- Introduction -->
+                <div class="about-intro">
+                    <h2>About Me</h2>
+                    <p>I am an Instrumentation Engineer with a strong interest in Industrial Instrumentation and Process Control, focusing on accurate measurement, sensors, transmitters, and calibration. Along with my core field, I am learning the basics of Full-Stack Development and building a foundation in Java, while also developing a growing interest in creating clean and simple web interfaces.</p>
+                    
+                    <p>My goal is to blend my instrumentation knowledge with software skills to build smarter and more efficient solutions, and I am continuously learning and exploring new technologies to grow in both engineering and development fields.</p>
+                </div>
+
+                <!-- Areas of Interest -->
+                <div class="interests-section">
+                    <h2>Areas of Interest</h2>
+                    <div class="interests-grid">
+                        <div class="interest-card">
+                            <i class="fas fa-industry"></i>
+                            <h3>Industrial Instrumentation</h3>
+                            <p>Specialized in measurement systems, sensors, transmitters, and calibration techniques for industrial applications.</p>
+                        </div>
+                        
+                        <div class="interest-card">
+                            <i class="fas fa-cogs"></i>
+                            <h3>Process Control</h3>
+                            <p>Expertise in automation, control systems, and optimization of industrial processes for efficiency and accuracy.</p>
+                        </div>
+                        
+                        <div class="interest-card">
+                            <i class="fas fa-code"></i>
+                            <h3>Full-Stack Development</h3>
+                            <p>Building foundation in Java and web development to create clean, efficient software solutions.</p>
+                        </div>
+                        
+                        <div class="interest-card">
+                            <i class="fas fa-laptop-code"></i>
+                            <h3>Web Interfaces</h3>
+                            <p>Developing interest in creating clean, simple, and user-friendly web interfaces and applications.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info-section">
+                <h2>Contact Information</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <a href="mailto:gopikannahendran14@gmail.com">gopikannahendran14@gmail.com</a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <a href="tel:+917010590477">+91 7010590477</a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/Gopikal40" target="_blank">github.com/Gopikal40</a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>Tamil Nadu, India</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Gopika<span>M</span></div>
+                    <p>Instrumentation Engineer with expertise in industrial systems and growing skills in software development. Committed to building efficient solutions through continuous learning.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/Gopikal40" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="mailto:gopikannahendran14@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="skills-education.html">Skills & Education</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="certifications-training.html">Certifications</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Education</h3>
+                    <p><i class="fas fa-university"></i> Kongu Engineering College</p>
+                    <p><i class="fas fa-graduation-cap"></i> BE Electronics & Instrumentation</p>
+                    <p><i class="fas fa-calendar-alt"></i> 2023 – 2027</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Gopika M. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
